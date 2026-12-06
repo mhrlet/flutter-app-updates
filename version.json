@@ -1,7 +1,7 @@
 {
   "android": {
     "version": "3.0.11",
-    "versionCode": 31,
+    "versionCode": 32,
     "apkUrl": "https://raw.githubusercontent.com/LegacyOffice/apps_Mlegacy/main/MLegacyTv.apk",
     "playStoreUrl": "https://www.mlegacytv.com/download",
     "websiteUrl": "https://www.mlegacytv.com/download",
