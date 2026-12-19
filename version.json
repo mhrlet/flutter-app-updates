@@ -1,6 +1,6 @@
 {
   "android": {
-    "version": "3.0.12",
+    "version": "3.0.13",
     "versionCode": 33,
     "apkUrl": "https://raw.githubusercontent.com/LegacyOffice/apps_Mlegacy/main/MLegacyTv.apk",
     "playStoreUrl": "https://www.mlegacytv.com/download",
@@ -9,10 +9,7 @@
     "mandatory": true,
     "releaseNotes": "Added filter screen, fixed downloads",
     "versionSupportList": [
-      "2.9.20",
-      "3.0.10",
-      "3.0.11",
-      "3.0.12",
+      
       "3.0.13"
     ],
     "maintenance": true,
