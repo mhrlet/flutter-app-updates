@@ -9,6 +9,7 @@
     "mandatory": true,
     "releaseNotes": "Added filter screen, fixed downloads",
     "versionSupportList": [
+      "3.0.14",
       "3.0.15"
     ],
     "maintenance": true,
