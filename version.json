@@ -1,6 +1,6 @@
 {
   "android": {
-    "version": "3.0.13",
+    "version": "3.0.15",
     "versionCode": 34,
     "apkUrl": "https://www.mlegacytv.com/download",
     "playStoreUrl": "https://www.mlegacytv.com/download",
@@ -9,7 +9,6 @@
     "mandatory": true,
     "releaseNotes": "Added filter screen, fixed downloads",
     "versionSupportList": [
-      "3.0.13",
       "3.0.14",
       "3.0.15"
     ],
