@@ -22,7 +22,8 @@
     "releaseNotes": "Fixed download, update please",
     "versionSupportList": [
       "0.4.2",
-      "0.4.3"
+      "0.4.3",
+      "0.4.4"
     ],
     "maintenance": false,
     "maintenanceVersions": []
@@ -34,7 +35,8 @@
     "releaseNotes": "Fixed download, update please",
     "versionSupportList": [
       "0.4.2",
-       "0.4.3"
+      "0.4.3",
+      "0.4.4",
     ],
     "maintenance": false,
     "maintenanceVersions": []
