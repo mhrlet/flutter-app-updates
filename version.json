@@ -64,13 +64,10 @@
       "mandatory": true,
       "releaseNotes": "New features and major improvements.",
       "versionSupportList": [
-        "3.0.16",
-       
+        "3.0.16"
       ],
       "maintenance": false,
-      "maintenanceVersions": [
-       
-      ]
+      "maintenanceVersions": []
     },
     "macos": {
       "version": "1.4.0",
