@@ -1,20 +1,50 @@
-
 {
   "android": {
-    "version": "3.0.15",
-    "versionCode": 36,
-    "apkUrl": "https://www.mlegacytv.com/download",
+    "version": "3.0.18",
+    "versionCode": 39,
+    "apkUrl": "https://pub-54a0867f76d5446cb9a490c55281ba00.r2.dev/v1/app-zannya-release.apk",
     "playStoreUrl": "https://www.mlegacytv.com/download",
     "websiteUrl": "https://www.mlegacytv.com/download",
     "notificationsDisabledVersions": [],
     "mandatory": true,
-    "releaseNotes": "Added filter screen, fixed downloads",
+    "releaseNotes": "Faster Telegram-style downloads, offline replay, better_player Windows support",
     "versionSupportList": [
-      "3.0.14",
-      "3.0.15"
+      "3.0.16",
+      "3.0.17",
+      "3.0.18"
     ],
-    "maintenance": true,
+    "maintenance": false,
     "maintenanceVersions": []
+  },
+  "laba": {
+    "android": {
+      "version": "3.0.18",
+      "versionCode": 39,
+      "apkUrl": "https://pub-54a0867f76d5446cb9a490c55281ba00.r2.dev/v1/app-laba-release%20(2).apk",
+      "playStoreUrl": "https://labafilms.online/app",
+      "websiteUrl": "https://labafilms.online/app",
+      "notificationsDisabledVersions": [],
+      "mandatory": true,
+      "releaseNotes": "Laba Films app with Mobile Money passes, faster downloads, and offline replay",
+      "versionSupportList": [
+        "3.0.18"
+      ],
+      "maintenance": false,
+      "maintenanceVersions": []
+    },
+    "desktop": {
+      "windows": {
+        "version": "3.0.18",
+        "downloadUrl": "https://pub-54a0867f76d5446cb9a490c55281ba00.r2.dev/v1/LabaFilms_Windows_Setup.exe",
+        "mandatory": true,
+        "releaseNotes": "Laba Films Windows desktop release",
+        "versionSupportList": [
+          "3.0.18"
+        ],
+        "maintenance": false,
+        "maintenanceVersions": []
+      }
+    }
   },
   "androidUltra": {
     "version": "0.4.2",
@@ -59,12 +89,14 @@
   },
   "desktop": {
     "windows": {
-      "version": "2.9.4",
-      "downloadUrl": "https://raw.githubusercontent.com/LegacyOffice/apps_Mlegacy/main/MlegacyTv_Desktop.exe",
+      "version": "3.0.18",
+      "downloadUrl": "https://pub-54a0867f76d5446cb9a490c55281ba00.r2.dev/v1/ZannyaMovies_Windows_Setup%20(2).exe",
       "mandatory": true,
-      "releaseNotes": "New features and major improvements.",
+      "releaseNotes": "New desktop layout, Live TV, native player, and Telegram-style downloads.",
       "versionSupportList": [
-        "3.0.16"
+        "3.0.16",
+        "3.0.17",
+        "3.0.18"
       ],
       "maintenance": false,
       "maintenanceVersions": []
