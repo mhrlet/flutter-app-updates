@@ -1,7 +1,7 @@
 {
   "android": {
-    "version": "3.1.0",
-    "versionCode": 40,
+    "version": "3.1.1",
+    "versionCode": 41,
     "apkUrl": "https://pub-54a0867f76d5446cb9a490c55281ba00.r2.dev/v1/app-zannya-release.apk",
     "playStoreUrl": "https://www.mlegacytv.com/download",
     "websiteUrl": "https://www.mlegacytv.com/download",
@@ -13,16 +13,17 @@
       "3.0.17",
       "3.0.18",
       "1.1.0",
-      "3.1.0"
+      "3.1.0",
+      "3.1.1"
     ],
     "maintenance": false,
     "maintenanceVersions": []
   },
   "laba": {
     "android": {
-      "version": "1.1.0",
-      "versionCode": 40,
-      "apkUrl": "https://pub-54a0867f76d5446cb9a490c55281ba00.r2.dev/v1/app-laba-release%20(2).apk",
+      "version": "1.1.1",
+      "versionCode": 41,
+      "apkUrl": "https://pub-54a0867f76d5446cb9a490c55281ba00.r2.dev/v2/app-laba-release.apk",
       "playStoreUrl": "https://labafilms.online/app",
       "websiteUrl": "https://labafilms.online/app",
       "notificationsDisabledVersions": [],
@@ -30,20 +31,22 @@
       "releaseNotes": "Laba Films independent version line, Mobile Money passes auto-link, deep linking, and MakyReach push.",
       "versionSupportList": [
         "3.0.18",
-        "1.1.0"
+        "1.1.0",
+        "1.1.1"
       ],
       "maintenance": false,
       "maintenanceVersions": []
     },
     "desktop": {
       "windows": {
-        "version": "1.1.0",
+        "version": "1.1.1",
         "downloadUrl": "https://pub-54a0867f76d5446cb9a490c55281ba00.r2.dev/v1/LabaFilms_Windows_Setup.exe",
         "mandatory": true,
         "releaseNotes": "Laba Films Windows desktop release.",
         "versionSupportList": [
           "3.0.18",
-          "1.1.0"
+          "1.1.0",
+          "1.1.1"
         ],
         "maintenance": false,
         "maintenanceVersions": []
@@ -81,7 +84,7 @@
   },
   "desktop": {
     "windows": {
-      "version": "2.1.0",
+      "version": "2.1.1",
       "downloadUrl": "https://pub-54a0867f76d5446cb9a490c55281ba00.r2.dev/v1/ZannyaMovies_Windows_Setup%20(2).exe",
       "mandatory": true,
       "releaseNotes": "Zannya Desktop independent version line, Live TV, native player, and faster downloads.",
@@ -90,7 +93,8 @@
         "3.0.16",
         "3.0.17",
         "3.0.18",
-        "2.1.0"
+        "2.1.0",
+        "2.1.1"
       ],
       "maintenance": false,
       "maintenanceVersions": []
