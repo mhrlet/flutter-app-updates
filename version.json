@@ -77,7 +77,8 @@
       "releaseNotes": "Zannya Desktop update with Watch History and Save to Gallery fixes.",
       "versionSupportList": [
         "2.1.2",
-        "3.0.18"
+        "3.0.18",
+        "3.1.2",
       ],
       "maintenance": false,
       "maintenanceVersions": []
