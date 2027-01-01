@@ -40,7 +40,8 @@
         "releaseNotes": "Card payments, Live Parties, cleaner checkout, compact Continue Watching, and series playback fixes.",
         "versionSupportList": [
           "1.1.2",
-          "1.1.3"
+          "1.1.3",
+          "3.0.18"
         ],
         "maintenance": false,
         "maintenanceVersions": []
@@ -79,6 +80,7 @@
       "versionSupportList": [
         "2.1.2",
         "3.1.2",
+        "3.0.18",
         "3.1.3"
       ],
       "maintenance": false,
